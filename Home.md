@@ -1,3 +1,4 @@
+`
 #!/bin/bash
 s='trunk'
 d='applerelease'
@@ -26,3 +27,4 @@ while IFS='' read -r line || [[ -n "$line" ]]; do
         echo "**Error No Source File [$l] **"
     fi
 done < ./tmp
+`
