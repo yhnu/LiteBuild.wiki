@@ -1,3 +1,5 @@
+
+### 快速merge工具
 ```shell
 #!/bin/bash
 s='trunk'
